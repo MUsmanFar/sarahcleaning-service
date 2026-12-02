@@ -1,0 +1,58 @@
+export const articles = [
+  {
+    slug: 'regular-vs-deep-cleaning',
+    image: '/images/blog/cleaning-guide.webp',
+    alt: ['Sunlight in a tidy living room', 'ضوء الشمس في غرفة معيشة مرتبة'],
+    title: ['Regular Cleaning vs. Deep Cleaning: What’s the Difference?', 'ما الفرق بين التنظيف الدوري والتنظيف العميق؟'],
+    intro: ['Choose the level of cleaning that fits how your rooms are used and how much attention they need.', 'اختر مستوى التنظيف المناسب لطريقة استخدام غرفك ومقدار العناية التي تحتاجها.'],
+    label: ['Cleaning guide', 'دليل التنظيف'],
+    sections: [
+      [['What regular cleaning usually covers', 'ماذا يشمل التنظيف الدوري عادةً؟'], ['Think about the surfaces you see or touch every day. Dusting reachable furniture, vacuuming busy floors and wiping the kitchen counter are common upkeep tasks. A regular visit makes sense when the home is already in reasonably good order.', 'فكّر في الأسطح التي تراها أو تلمسها كل يوم. إزالة الغبار عن الأثاث السهل الوصول إليه، وكنس الأرضيات كثيرة الاستخدام، ومسح أسطح المطبخ أمثلة على العناية الدورية. يناسب هذا الخيار المنزل الذي يُعتنى به بانتظام.']],
+      [['When to ask for a deeper clean', 'متى تطلب تنظيفاً أعمق؟'], ['Start with the rooms where buildup has had time to collect. You might want extra attention around taps, along floor edges or on a kitchen splashback. Floor materials and the finishes on cupboards and fittings can change what is suitable.', 'ابدأ بالغرف التي تراكمت فيها الأوساخ مع الوقت. قد تحتاج إلى عناية إضافية حول الصنابير أو حواف الأرضيات أو الجدار خلف سطح المطبخ. تؤثر خامات الأرضيات وتشطيبات الخزائن والتركيبات في الطريقة المناسبة للتنظيف.']],
+      [['Make a short priority list', 'ضع قائمة قصيرة بالأولويات'], ['Walk through your home and pick the three areas you most want addressed. When you ask for a quote, share the size of your home, those priorities and any delicate materials. Ask Sarah to confirm which tasks can be included in your visit.', 'تجوّل في منزلك واختر أكثر ثلاث مناطق تحتاج إلى اهتمام. عند طلب عرض السعر، اذكر مساحة المنزل وهذه الأولويات وأي خامات حساسة. اطلب من سارة تأكيد المهام التي يمكن إدراجها في الزيارة.']],
+    ],
+    service: 'deep-cleaning',
+  },
+  {
+    slug: 'keep-your-sofa-fresh',
+    image: '/images/blog/sofa-care.webp',
+    alt: ['An upholstery tool on a sofa seat', 'أداة لتنظيف المفروشات على مقعد كنبة'],
+    title: ['How to Keep Your Sofa Fresh for Longer', 'كيف تحافظ على نظافة الكنب لمدة أطول؟'],
+    intro: ['A few small habits help keep dust, crumbs and fresh spills from settling into upholstery.', 'تساعد عادات بسيطة على تقليل تراكم الغبار والفتات والسوائل المنسكبة حديثاً على المفروشات.'],
+    label: ['Upholstery care', 'العناية بالمفروشات'],
+    sections: [
+      [['Check the care label first', 'ابدأ بمراجعة تعليمات العناية'], ['Look under the cushions or check the manufacturer’s guidance. Fabrics and cushion fillings vary, and some do not tolerate water. Wash removable covers only when their instructions permit it.', 'ابحث عن الملصق أسفل الوسائد أو راجع تعليمات الشركة المصنّعة. تختلف الأقمشة والحشوات، وبعضها لا يتحمل الماء. اغسل الأغطية القابلة للإزالة فقط إذا سمحت تعليمات العناية بذلك.']],
+      [['Keep up with loose dust', 'تخلّص من الغبار المتراكم بانتظام'], ['If the care instructions allow vacuuming, use a soft upholstery attachment and low suction around seams and under loose cushions. Rotate interchangeable cushions occasionally to spread wear more evenly.', 'إذا سمحت التعليمات بالكنس، استخدم فرشاة ناعمة مخصصة للمفروشات وقوة شفط منخفضة عند الخياطات وتحت الوسائد المتحركة. بدّل أماكن الوسائد المتشابهة من حين لآخر لتوزيع الاستعمال بالتساوي.']],
+      [['Blot fresh spills gently', 'امتصّ السوائل المنسكبة برفق'], ['Use a clean dry cloth to lift excess liquid by pressing lightly before it spreads. Strong rubbing can push liquid deeper or damage the surface. If a mark remains, share the fabric label and the cause of the spill when requesting help.', 'استخدم قطعة قماش جافة ونظيفة لامتصاص السائل بالضغط الخفيف قبل انتشاره. قد يدفع الفرك الشديد السائل إلى الداخل أو يضر بالقماش. إذا بقي أثر، اذكر بيانات القماش وسبب البقعة عند طلب المساعدة.']],
+    ],
+    service: 'sofa-cleaning',
+  },
+  {
+    slug: 'manage-riyadh-home-dust',
+    image: '/images/blog/riyadh-dust.webp',
+    alt: ['Hands adjusting curtains in a living room', 'يدان ترتّبان الستائر في غرفة معيشة'],
+    title: ['How to Manage Dust Inside Your Riyadh Home', 'كيف تقلّل الغبار داخل منزلك في الرياض؟'],
+    intro: ['Focus on entrances, soft furnishings and surfaces where dust tends to settle first.', 'ركّز على المداخل والمفروشات والأسطح التي يترسّب عليها الغبار أولاً.'],
+    label: ['Riyadh home care', 'العناية بالمنزل في الرياض'],
+    sections: [
+      [['Start at the entrance', 'ابدأ من المدخل'], ['Use a mat that you can clean easily and establish a spot for shoes near the door. Wipe the inside of window tracks and nearby sills when dust visibly collects. During visibly dusty conditions outdoors, close windows if you can do so safely.', 'ضع بساطاً يسهل تنظيفه وخصّص مكاناً للأحذية قرب الباب. امسح مسارات النوافذ من الداخل والحواف القريبة عند ظهور الغبار. عندما يكون الجو مغبراً، أغلق النوافذ إذا كان ذلك آمناً.']],
+      [['Work from high surfaces to the floor', 'ابدأ من الأسطح العالية وانتهِ بالأرضية'], ['Wipe shelves and furniture before cleaning the floor so that any dust that falls is picked up last. A lightly damp microfibre cloth can collect dust on surfaces that tolerate moisture. Use a dry cloth on finishes that require it.', 'امسح الرفوف والأثاث أولاً لتتمكن من جمع الغبار المتساقط عند تنظيف الأرضية. تساعد قطعة ألياف دقيقة رطبة قليلاً على جمع الغبار عن الأسطح المقاومة للرطوبة. استخدم قطعة جافة إذا تطلّب التشطيب ذلك.']],
+      [['Pick a routine for busy rooms', 'ضع روتيناً للغرف كثيرة الاستخدام'], ['Check the entryway, living room and bedrooms regularly. Follow the care label before washing curtains or vacuuming upholstery. If you request a clean after a particularly dusty period, tell Sarah which areas need attention first.', 'تفقد المدخل وغرفة المعيشة وغرف النوم بانتظام. اتبع ملصق العناية قبل غسل الستائر أو كنس المفروشات. إذا طلبت تنظيفاً بعد فترة كثرت فيها الأتربة، أخبر سارة بالمناطق التي تحتاج إلى أولوية.']],
+    ],
+    service: 'regular-cleaning',
+  },
+  {
+    slug: 'weekly-home-cleaning-checklist',
+    image: '/images/blog/weekly-checklist.webp',
+    alt: ['A kitchen with pale stone countertops', 'مطبخ بأسطح عمل من الحجر الفاتح'],
+    title: ['Your Essential Weekly Home Cleaning Checklist', 'قائمة أساسية لتنظيف المنزل أسبوعياً'],
+    intro: ['Organise the weekly basics by room so you can spend your time where it matters.', 'رتّب مهام التنظيف الأسبوعية حسب الغرفة لتخصّص وقتك لما يحتاج إلى العناية.'],
+    label: ['Home routines', 'روتين المنزل'],
+    sections: [
+      [['Kitchen and bathroom', 'المطبخ والحمام'], ['In the kitchen, clear and wipe preparation surfaces, clean the sink and wipe frequently touched handles. In the bathroom, give the basin, mirror and toilet attention. Use separate cloths for the toilet and food-preparation areas, and follow each product’s label.', 'في المطبخ، أفرغ أسطح التحضير وامسحها، ونظّف الحوض والمقابض كثيرة اللمس. في الحمام، اهتم بالمغسلة والمرآة والمرحاض. استخدم قطع قماش منفصلة للمرحاض وأماكن إعداد الطعام، واتبع تعليمات كل منتج.']],
+      [['Living room and bedrooms', 'غرفة المعيشة وغرف النوم'], ['Put loose items away, dust easy-to-reach surfaces and vacuum or sweep according to the floor type. Change bed linen as needed. Finish by cleaning the floors, using only products and moisture levels suitable for their material.', 'أعد الأغراض المتناثرة إلى أماكنها، وأزل الغبار عن الأسطح التي يسهل الوصول إليها، واكنس بالطريقة المناسبة لنوع الأرضية. بدّل أغطية الأسرّة حسب الحاجة. اختتم بتنظيف الأرضيات باستخدام مواد وكمية رطوبة مناسبة لخاماتها.']],
+      [['Rotate one extra task', 'أضف مهمة إضافية بالتناوب'], ['Pick one additional area each week, such as the entrance mat, the space beneath a movable chair or the outside of kitchen cabinets. If you plan to enquire about recurring cleaning, share your priorities and ask Sarah about availability.', 'اختر منطقة إضافية كل أسبوع، مثل بساط المدخل أو أسفل كرسي قابل للتحريك أو الواجهات الخارجية لخزائن المطبخ. إذا كنت تنوي الاستفسار عن تنظيف متكرر، فاذكر أولوياتك واسأل سارة عن التوفر.']],
+    ],
+    service: 'regular-cleaning',
+  },
+] as const;
