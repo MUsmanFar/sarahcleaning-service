@@ -41,19 +41,19 @@ The enquiry flow runs in the browser. The WhatsApp link opens a draft for the vi
 
 ## What Sarah should confirm before launch
 
-- Proposed wordmark, cleaning favicon, Arabic brand wording and the final production domain.
+- Final production domain and any future changes to the supplied branding.
 - Ownership and ongoing availability of the listed phone, WhatsApp number and email.
 - Cleaning checklists, any exclusions, suitable equipment and supplies, and what customers need to provide.
 - District availability, visit times and whether recurring visits can be arranged.
 - Any booking, payment, changes or cancellation practices to include in the terms and privacy copy.
 - Permission and usage rights for authentic replacement photos and testimonials. With permission, use genuine before and after pairs shot from the same position. The testimonial section renders when approved entries are added.
 
-The [public listing](https://expatriatesksa.com/ad/sarah-s-cleaning-services-within-riyadh) was used to verify the service categories, service area, contact channels and request-based pricing.
+The public listing confirms the four cleaning categories, contact details and request-based pricing. The supplied business website also lists hourly, daily, weekly, monthly, live-in and live-out cleaning enquiries. [Public listing](https://expatriatesksa.com/ad/sarah-s-cleaning-services-within-riyadh) · [Business website](https://wispy-fog-79e9.naojohnson724.workers.dev/)
 
 ## Content and assets
 
 - `src/lib/content.ts` holds bilingual service data, room descriptions, frequencies, district examples, contact details and FAQs. Articles live in `src/lib/articles.ts`.
-- `public/images/` contains the optimised WebP photography organised by use. Replace images at their current names or update paths and alternative text together. `public/branding/` contains the proposed favicon.
+- `public/images/` contains the optimised WebP photography organised by use. Replace images at their current names or update paths and alternative text together. `public/branding/` contains the supplied logo and its favicon, Apple touch icon and social-preview variants.
 - The compressed Cairo, Inter and Manrope fonts and their SIL Open Font Licenses are in `src/app/fonts/`.
 - The built-in ImageGen tool generated the illustrative photography for this proposal. All photos, including the comparison examples and skyline, are marked as illustrative.
 

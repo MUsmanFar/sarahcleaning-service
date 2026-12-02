@@ -1,14 +1,12 @@
 import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
-import { brand, email, local, nav, phone, phoneDisplay, services, tr, whatsApp, type Language } from '@/lib/content';
+import { brand, brandLogo, email, local, nav, phone, phoneDisplay, services, tr, whatsApp, type Language } from '@/lib/content';
 import { HeaderControls } from './header-controls';
 
 export function Brand({ lang }: { lang: Language }) {
   return <Link className="brand" href={'/' + lang}>
-    <svg viewBox="0 0 40 40" width="40" height="40" fill="currentColor" aria-hidden="true">
-      <path d="M18 1c1.9 10.4 6.3 14.9 16 17-9.7 2-14.1 6.5-16 17-2-10.5-6.4-15-16-17C11.6 15.9 16 11.4 18 1ZM34 24c.8 4.1 2.7 6 6 7-3.3.8-5.2 2.7-6 7-.9-4.3-2.8-6.2-6-7 3.2-1 5.1-2.9 6-7Z"/>
-    </svg>
-    <span><strong>{tr(lang, 'Sarah’s', 'سارة')}</strong>{' '}<small>{tr(lang, 'CLEANING SERVICES', 'لخدمات التنظيف')}</small></span>
+    <Image src={brandLogo} alt={local(lang, brand)} width={900} height={218} unoptimized />
   </Link>;
 }
 

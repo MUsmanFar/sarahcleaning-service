@@ -74,7 +74,7 @@ export function QuoteBuilder({ lang }: { lang: Language }) {
   const fields = {
     service: t('Service', 'الخدمة'), property: t('Property type', 'نوع السكن'),
     quantity: service?.kind === 'sofa' ? t('Number of sofas', 'عدد قطع الكنب') : service?.kind === 'carpet' ? t('Number of carpets', 'عدد قطع السجاد') : t('Number of rooms', 'عدد الغرف'),
-    frequency: t('Cleaning frequency', 'وتيرة التنظيف'), date: t('Preferred date', 'التاريخ المفضل'),
+    frequency: t('Cleaning arrangement', 'ترتيب التنظيف'), date: t('Preferred date', 'التاريخ المفضل'),
     time: t('Preferred time', 'الوقت المفضل'), district: t('Riyadh district', 'الحي في الرياض'),
     name: t('Your name', 'اسمك'), phone: t('Phone number', 'رقم الهاتف'), notes: t('Additional requirements', 'متطلبات إضافية'),
   };

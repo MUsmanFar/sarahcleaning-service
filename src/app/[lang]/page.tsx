@@ -6,7 +6,7 @@ import { Gallery } from '@/components/gallery';
 import { QuoteBuilder } from '@/components/quote-builder';
 import { Disclosure, Photo, SectionTitle, ServiceScope, Testimonials } from '@/components/ui';
 import { articles } from '@/lib/articles';
-import { brand, districts, email, faqs, frequencies, local, phone, rooms, serviceMessage, services, tr, whatsApp } from '@/lib/content';
+import { brand, brandLogo, districts, email, faqs, frequencies, local, phone, rooms, serviceMessage, services, tr, whatsApp } from '@/lib/content';
 import { requireLanguage } from '@/lib/route';
 import { origin, pageMetadata } from '@/lib/seo';
 
@@ -46,7 +46,7 @@ export default async function Home({ params }: Props) {
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'LocalBusiness', '@id': origin + '/#business', name: brand[0], alternateName: brand[1], url: origin + base,
+      { '@type': 'LocalBusiness', '@id': origin + '/#business', name: brand[0], alternateName: brand[1], url: origin + base, logo: origin + brandLogo,
         telephone: phone, email, areaServed: { '@type': 'City', name: 'Riyadh', containedInPlace: { '@type': 'Country', name: 'Saudi Arabia' } }, contactPoint: { '@type': 'ContactPoint', telephone: phone, url: whatsApp() } },
       ...services.map(service => ({ '@type': 'Service', name: local(lang, service.title), provider: { '@id': origin + '/#business' }, areaServed: { '@type': 'City', name: 'Riyadh' }, url: origin + base + '/services/' + service.id })),
     ],
@@ -156,7 +156,7 @@ export default async function Home({ params }: Props) {
     </section>
 
     <section className="wrap section frequency">
-      <SectionTitle label={t('CLEANING FREQUENCY', 'وتيرة التنظيف')} title={t('How often would you like a clean?', 'كم مرة تود تنظيف منزلك؟')}>{t('Select a proposed frequency to ask Sarah about availability.', 'اختر الوتيرة المقترحة للاستفسار من سارة عن التوفر.')}</SectionTitle>
+      <SectionTitle label={t('CLEANING ARRANGEMENTS', 'ترتيبات التنظيف')} title={t('Find an arrangement that suits your home.', 'اختر ترتيب التنظيف الذي يناسب منزلك.')}>{t('Ask Sarah about hourly, daily, recurring, live-in or live-out cleaning. Share your preferred hours or arrangement so Sarah can confirm availability and pricing.', 'اسأل سارة عن التنظيف بالساعة أو يومياً أو بشكل دوري أو مع إقامة أو بدون إقامة. اذكر الساعات أو الترتيب المفضل لتؤكّد سارة التوفر والتكلفة.')}</SectionTitle>
       <div className="frequency-grid">{frequencies.map((frequency, i) => <a key={frequency[0]} href="#quote" data-quote-frequency={i}><CalendarDays size={21} strokeWidth={1.5}/>{local(lang, frequency)}</a>)}</div>
     </section>
 

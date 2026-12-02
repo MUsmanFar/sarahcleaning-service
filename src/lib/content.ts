@@ -4,6 +4,7 @@ type Bilingual = readonly [string, string];
 export const tr = (lang: Language, en: string, ar: string) => lang === 'ar' ? ar : en;
 export const local = (lang: Language, text: Bilingual) => tr(lang, ...text);
 export const brand = ["Sarah’s Cleaning Services", 'سارة لخدمات التنظيف'] as const;
+export const brandLogo = '/branding/sarah-logo.webp';
 export const phone = '+966570411897';
 export const phoneDisplay = '+966 57 041 1897';
 export const email = 'naojohnson724@gmail.com';
@@ -62,7 +63,16 @@ export const rooms = [
 ] as const;
 
 export const times = [['Morning', 'صباحاً'], ['Afternoon', 'بعد الظهر'], ['Evening', 'مساءً'], ['Flexible', 'وقت مرن']] as const;
-export const frequencies = [['One-time cleaning', 'تنظيف لمرة واحدة'], ['Weekly cleaning', 'تنظيف أسبوعي'], ['Bi-weekly cleaning', 'تنظيف كل أسبوعين'], ['Monthly cleaning', 'تنظيف شهري']] as const;
+export const frequencies = [
+  ['One-time cleaning', 'تنظيف لمرة واحدة'],
+  ['Weekly cleaning', 'تنظيف أسبوعي'],
+  ['Bi-weekly cleaning', 'تنظيف كل أسبوعين'],
+  ['Monthly cleaning', 'تنظيف شهري'],
+  ['Hourly cleaning', 'تنظيف بالساعة'],
+  ['Daily cleaning', 'تنظيف يومي'],
+  ['Live-out cleaning', 'تنظيف بدون إقامة'],
+  ['Live-in cleaning', 'تنظيف مع إقامة'],
+] as const;
 export const properties = [['Apartment', 'شقة'], ['Villa', 'فيلا'], ['Other home type', 'نوع سكن آخر']] as const;
 export const districts = [['Al Olaya', 'العليا'], ['Al Malaz', 'الملز'], ['Al Yasmin', 'الياسمين'], ['Al Narjis', 'النرجس'], ['Al Shifa', 'الشفا'], ['Al Rawdah', 'الروضة'], ['Al Nakheel', 'النخيل'], ['Al Wadi', 'الوادي'], ['Al Rimal', 'الرمال']] as const;
 
